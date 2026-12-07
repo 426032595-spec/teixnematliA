@@ -1,0 +1,12 @@
+{
+  "appId": "com.teixnematli.app",
+  "appName": "Teixnematli",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#04060a",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "StatusBar": { "style": "DARK", "backgroundColor": "#04060a", "overlaysWebView": false }
+  }
+}
